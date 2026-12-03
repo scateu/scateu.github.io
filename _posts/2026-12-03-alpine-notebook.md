@@ -1,8 +1,9 @@
 ---
-layout: post
 title:  "Alpine作为记事本"
-date: 2026-12-03 16:27:00
+layout: post
+date: 2026-12-03
 ---
+
 
 ```
 以下使用AI生成, 基于 https://github.com/scateu/alpine-patches/blob/master/0006-notebook/RELEASE.txt
